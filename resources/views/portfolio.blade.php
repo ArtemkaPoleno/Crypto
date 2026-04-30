@@ -9,7 +9,7 @@
 <body class="bg-gray-900 text-white min-h-screen p-10">
 
     <div class="max-w-6xl mx-auto">
-        <h1 class="text-4xl font-bold mb-8 text-green-400">🚀 Мой Крипто Портфель</h1>
+        <h1 class="text-4xl font-bold mb-8 text-green-400">Мой Крипто Портфель</h1>
 
         @if(session('success'))
             <div class="bg-green-600 text-white p-4 rounded mb-6">{{ session('success') }}</div>
@@ -46,8 +46,6 @@
             <h2 class="text-xl font-bold mb-4">Добавить актив</h2>
             <form action="{{ route('holdings.store') }}" method="POST" class="grid grid-cols-1 md:grid-cols-6 gap-4">
                 @csrf
-                
-                <!-- Поиск монеты -->
                 <div class="md:col-span-2 relative">
                     <label class="block text-gray-400 text-sm mb-1">Поиск монеты</label>
                     <input 

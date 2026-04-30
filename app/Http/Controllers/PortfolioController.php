@@ -100,7 +100,7 @@ class PortfolioController extends Controller
     try {
         // 🔥 ИСПОЛЬЗУЕМ ПУБЛИЧНЫЙ ЭНДПОИНТ (без ключа)
         $response = Http::timeout(10)
-            ->withUserAgent('Mozilla/5.0') // Некоторые сервера блокируют без User-Agent
+            ->withUserAgent('Mozilla/5.0')
             ->get("https://api.coingecko.com/api/v3/search", [
                 'query' => $query
             ]);
